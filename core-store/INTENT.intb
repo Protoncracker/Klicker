@@ -1,0 +1,15 @@
+# core-store IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Persist local state without exposing partial writes or accepting corrupted data.
+
+## Goals / Key Objectives
+
+Use versioned formats, explicit migrations, and atomic replacement.
+
+## Scope
+
+Profiles, macros, settings, and cosmetic state; no Android or network.

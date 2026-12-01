@@ -1,0 +1,15 @@
+# app IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Own the user workflow, run state, and Android application wiring.
+
+## Goals / Key Objectives
+
+Keep control explicit and expose truthful backend and capability state.
+
+## Scope
+
+Application shell, UI, permissions, lifecycle, and flavor wiring; no direct gesture injection.

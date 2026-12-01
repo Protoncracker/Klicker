@@ -1,0 +1,15 @@
+# backend-shizuku IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Implement the optional Shizuku input path.
+
+## Goals / Key Objectives
+
+Use granted shell-UID access behind the backend contract.
+
+## Scope
+
+Shizuku availability and dispatch; no root acquisition or UI state.

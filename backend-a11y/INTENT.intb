@@ -1,0 +1,15 @@
+# backend-a11y IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Implement the stock-device accessibility input path.
+
+## Goals / Key Objectives
+
+Probe live capabilities, dispatch gestures, and release contacts safely.
+
+## Scope
+
+Accessibility service and gesture backend; no Shizuku or Root implementation.

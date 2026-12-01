@@ -1,0 +1,15 @@
+# core-engine IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Turn validated configuration into deterministic contact plans.
+
+## Goals / Key Objectives
+
+Keep planning pure, bounded, and testable on the JVM.
+
+## Scope
+
+Planning, scheduling, humanization, and batch packing; no Android or I/O.

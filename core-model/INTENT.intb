@@ -1,0 +1,15 @@
+# core-model IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Own and validate the immutable vocabulary used by every other module.
+
+## Goals / Key Objectives
+
+Provide typed model boundaries and reject invalid configuration before planning or dispatch.
+
+## Scope
+
+Models, validation, and typed errors; no Android, I/O, clock, or randomness.

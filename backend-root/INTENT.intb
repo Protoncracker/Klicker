@@ -1,0 +1,15 @@
+# backend-root IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Implement the optional privileged uinput path.
+
+## Goals / Key Objectives
+
+Validate all helper input and lift contacts on every exit path.
+
+## Scope
+
+Root helper protocol and lifecycle; no root acquisition or other backend logic.

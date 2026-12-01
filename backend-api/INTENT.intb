@@ -1,0 +1,15 @@
+# backend-api IntentBlueprint
+
+Author: protoncracker
+
+## Core Intent / Purpose
+
+Define the common contract for input backends.
+
+## Goals / Key Objectives
+
+Keep selection, capabilities, and release accounting independent of injection APIs.
+
+## Scope
+
+Backend interfaces and registry; no concrete platform injection.

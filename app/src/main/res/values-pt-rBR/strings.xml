@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Runtime -->
+    <string name="app_name">Klicker</string>
+    <string name="boot_channel_name">Prontidão na inicialização</string>
+    <string name="boot_ready_title">Klicker está pronto</string>
+    <string name="boot_ready_body">Prontidão restaurada após reinício. Toque em Iniciar manualmente quando quiser executar.</string>
+    <string name="overlay_start">Iniciar</string>
+    <string name="overlay_pause">Pausar</string>
+    <string name="overlay_resume">Retomar</string>
+    <string name="overlay_stop">Parar</string>
+    <string name="overlay_emergency">PARAR JÁ</string>
+    <string name="overlay_preview">Prévia</string>
+    <string name="overlay_profiles">Perfis</string>
+    <string name="overlay_passthrough_on">Captura com passagem ativa (Android 14+): os apps abaixo ainda recebem toques.</string>
+    <string name="overlay_passthrough_fallback">Captura exclusiva ativa: os apps abaixo não reagirão até a captura parar.</string>
+    <string name="capture_stop_save">Parar e salvar</string>
+    <string name="capture_cancel">Cancelar</string>
+    <string name="capture_counter_fmt">%1$d contatos · %2$.1fs</string>
+
+    <!-- Navigation & Content Descriptions -->
+    <string name="nav_harness">Início</string>
+    <string name="nav_onboarding">Guia Inicial</string>
+    <string name="nav_modes">Modos</string>
+    <string name="nav_humanizer">Humanizer</string>
+    <string name="nav_backends">Backends</string>
+    <string name="nav_profiles">Perfis</string>
+    <string name="nav_recorder">Gravador</string>
+    <string name="nav_cosmetics">Cosméticos</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_diagnostics">Diagnóstico</string>
+    <string name="nav_resilience">Resiliência</string>
+    <string name="nav_more">Mais</string>
+    <string name="cd_nav_icon">Navegar para %1$s</string>
+    <string name="cd_emergency_stop">Parada de emergência e liberação de todos os contatos</string>
+    <string name="cd_back">Voltar</string>
+    <string name="cd_delete">Excluir</string>
+    <string name="cd_move_up">Mover para cima</string>
+    <string name="cd_move_down">Mover para baixo</string>
+    <string name="cd_preview_canvas">Tela interativa de prévia de alvos</string>
+    <string name="cd_status_badge">Indicador de status</string>
+    <string name="cd_color_swatch">Amostra de cor</string>
+
+    <!-- RunState, Actions, & Shared Status -->
+    <string name="run_state_idle">Ocioso</string>
+    <string name="run_state_armed">Armado</string>
+    <string name="run_state_running">Em execução</string>
+    <string name="run_state_paused">Pausado</string>
+    <string name="run_state_stopping">Parando</string>
+    <string name="run_state_failed">Com falha</string>
+
+    <string name="action_arm">Armar</string>
+    <string name="action_start">Iniciar</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_resume">Retomar</string>
+    <string name="action_stop">Parar</string>
+    <string name="action_emergency_stop">Parada de Emergência</string>
+    <string name="action_reprobe">Reavaliar</string>
+    <string name="action_save">Salvar</string>
+    <string name="action_delete">Excluir</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_dismiss">Dispensar</string>
+    <string name="action_grant">Conceder</string>
+    <string name="action_open_settings">Abrir Ajustes</string>
+    <string name="action_show_overlay">Mostrar Sobreposição</string>
+    <string name="action_hide_overlay">Ocultar Sobreposição</string>
+    <string name="action_apply">Aplicar</string>
+    <string name="action_reset">Redefinir</string>
+    <string name="action_close">Fechar</string>
+
+    <string name="status_active_backend_fmt">Backend ativo: %1$s</string>
+    <string name="status_ceiling_fmt">Teto medido: %1$.1f toques/s</string>
+    <string name="status_ceiling_unmeasured">Teto: não medido</string>
+    <string name="status_probed_at_fmt">Medido em %1$s</string>
+    <string name="status_run_state_fmt">Estado: %1$s</string>
+    <string name="status_contacts_elapsed_fmt">%1$d contatos · %2$.2fs</string>
+    <string name="status_measured_cps_fmt">%1$.1f toques/s</string>
+    <string name="status_config_legal">Configuração válida</string>
+    <string name="status_config_illegal_fmt">Configuração inválida: %1$s</string>
+    <string name="status_unclean_shutdown_title">Execução anterior encerrada inesperadamente</string>
+    <string name="status_unclean_shutdown_body_fmt">O aplicativo foi encerrado durante uma execução ativa (%1$s). Os contatos foram liberados ao finalizar.</string>
+    <string name="status_unclean_shutdown_unknown">perfil não salvo</string>
+    <string name="status_no_backend">Nenhum backend ativo disponível</string>
+    <string name="status_emergency_stopped_fmt">Parada de emergência concluída (%1$s)</string>
+
+    <string name="label_unknown">Desconhecido</string>
+    <string name="label_none">Nenhum</string>
+    <string name="label_enabled">Ativado</string>
+    <string name="label_disabled">Desativado</string>
+    <string name="label_available">Disponível</string>
+    <string name="label_unavailable">Indisponível</string>
+    <string name="label_granted">Concedida</string>
+    <string name="label_missing">Ausente</string>
+    <string name="label_degraded_fmt">Degradado (%1$s)</string>
+    <string name="label_loading">Carregando…</string>
+
+    <!-- ConfigFields & McError -->
+    <string name="field_screen_width">Largura da tela</string>
+    <string name="field_screen_height">Altura da tela</string>
+    <string name="field_coord_x">Coordenada X</string>
+    <string name="field_coord_y">Coordenada Y</string>
+    <string name="field_region">Região</string>
+    <string name="field_path">Caminho</string>
+    <string name="field_radius">Raio do Humanizer</string>
+    <string name="field_deviation">Desvio de intervalo</string>
+    <string name="field_duration">Duração</string>
+    <string name="field_macro">Macro</string>
+    <string name="field_profile">Perfil</string>
+    <string name="field_target">Alvo</string>
+    <string name="field_capabilities">Capacidades</string>
+
+    <string name="err_allocation_failed">Falha na alocação de memória antes de concluir a operação.</string>
+    <string name="err_config_out_of_bounds_fmt">O valor de %1$s (%2$d) excede o limite permitido (%3$d).</string>
+    <string name="err_config_empty_points_fmt">São necessários pelo menos %1$d ponto(s) de alvo (atual: %2$d).</string>
+    <string name="err_config_too_many_points_fmt">Pontos de alvo em excesso (%2$d); máximo permitido é %1$d.</string>
+    <string name="err_config_period_too_small_fmt">O intervalo (%2$d ns) está abaixo do mínimo (%1$d ns).</string>
+    <string name="err_config_mode_mismatch_fmt">Os parâmetros de configuração não correspondem ao modo %1$s.</string>
+    <string name="err_store_io_fmt">Erro de E/S de armazenamento em %1$s durante %2$s.</string>
+    <string name="err_store_no_space_fmt">Espaço de armazenamento insuficiente para gravar %1$s.</string>
+    <string name="err_store_serialize_fmt">Não foi possível serializar os dados de %1$s.</string>
+    <string name="err_store_bad_magic_fmt">Cabeçalho de arquivo não reconhecido em %1$s.</string>
+    <string name="err_store_truncated_fmt">O arquivo %1$s está truncado ou incompleto.</string>
+    <string name="err_store_future_version_fmt">O arquivo %1$s usa versão futura não suportada (%2$d).</string>
+    <string name="err_store_oversize_fmt">O arquivo %1$s (%2$d bytes) excede o tamanho máximo permitido.</string>
+    <string name="err_store_bad_json_fmt">Dados malformados em %1$s perto do deslocamento %2$d.</string>
+    <string name="err_store_duplicate_key_fmt">Chave duplicada detectada em %1$s perto do deslocamento %2$d.</string>
+    <string name="err_store_uncertain_durability_fmt">Dados salvos em %1$s, mas a sincronização de durabilidade (%2$s) falhou.</string>
+    <string name="err_backend_unavailable_fmt">O backend %1$s está indisponível: %2$s</string>
+    <string name="err_backend_probe_failed_fmt">Falha na sonda de calibração em %1$s: %2$s</string>
+    <string name="err_backend_rejected_fmt">O backend %1$s rejeitou o envio: %2$s</string>
+    <string name="err_backend_overrun_fmt">O lote excedeu a capacidade do backend %1$s (%2$d contatos).</string>
+    <string name="err_backend_not_running_fmt">O backend %1$s não está em execução no momento.</string>
+    <string name="err_backend_release_failed_fmt">Falha ao liberar contatos em %1$s (IDs abertos: %2$s). Tente novamente a parada de emergência.</string>
+    <string name="err_backend_helper_dead_fmt">O auxiliar privilegiado encerrou inesperadamente (código: %1$s).</string>
+    <string name="err_backend_helper_protocol_fmt">O auxiliar rejeitou um quadro de protocolo malformado (código %1$d).</string>
+    <string name="err_backend_lost_mid_run_fmt">O backend %1$s ficou indisponível durante a execução; contatos liberados.</string>
+    <string name="err_perm_denied_fmt">Permissão negada: %1$s</string>
+    <string name="err_perm_revoked_fmt">Permissão revogada: %1$s</string>
+    <string name="err_perm_overlay_missing">A permissão de sobreposição (Exibir sobre outros apps) é necessária.</string>
+    <string name="err_perm_service_disabled">O serviço de acessibilidade está desativado. Ative o Klicker em Acessibilidade.</string>
+    <string name="err_record_aborted">A gravação da macro foi interrompida.</string>
+    <string name="err_record_empty">Nenhum contato foi capturado durante a gravação.</string>
+    <string name="err_record_limit_reached_fmt">Limite de captura (%1$d eventos) atingido; gravação parcial mantida.</string>
+    <string name="err_record_screen_changed_fmt">O tamanho da tela mudou (%1$dx%2$d para %3$dx%4$d) e um contato ficou fora dos limites.</string>
+    <string name="err_resilience_unclean_fmt">A execução anterior (%1$s) terminou sem parada limpa.</string>
+    <string name="err_resilience_boot_failed_fmt">Falha na etapa de prontidão ao iniciar durante %1$s.</string>
+    <string name="err_resilience_capability_lost_fmt">Capacidade necessária perdida: %1$s</string>
+
+    <!-- Harness Screen -->
+    <string name="harness_title">Bancada ao Vivo</string>
+    <string name="harness_subtitle">Observe contatos reais injetados, taxa medida e status do backend ativo.</string>
+    <string name="harness_contacts_received_fmt">Contatos recebidos: %1$d</string>
+    <string name="harness_measured_rate_fmt">Taxa observada: %1$.1f toques/s</string>
+    <string name="harness_tap_surface_label">Superfície de Toque Alvo</string>
+    <string name="harness_tap_surface_hint">Toque aqui diretamente ou execute o FreeRun para medir a recepção real.</string>
+    <string name="harness_reset_counter">Zerar Contador</string>
+    <string name="harness_quick_test_freerun">Teste Rápido FreeRun</string>
+    <string name="harness_accessibility_prompt">Ative o serviço de acessibilidade do Klicker para despachar gestos.</string>
+
+    <!-- Onboarding Screen -->
+    <string name="onboarding_title">Bem-vindo ao Klicker</string>
+    <string name="onboarding_subtitle">Configure as permissões e defina seu primeiro ponto alvo em poucos toques.</string>
+    <string name="onboarding_disclosure_title">Resumo de Privacidade da Acessibilidade</string>
+    <string name="onboarding_disclosure_reads">Lê: apenas o pacote do app ativo quando o auto-arme de Perfil está ligado.</string>
+    <string name="onboarding_disclosure_never_reads">Nunca lê: textos da tela, senhas, formulários ou conteúdo de janelas.</string>
+    <string name="onboarding_step_a11y_title">1. Ativar Serviço de Acessibilidade</string>
+    <string name="onboarding_step_a11y_desc">Permite que o Klicker execute gestos de toque sob seu comando.</string>
+    <string name="onboarding_step_overlay_title">2. Permitir Sobreposição Flutuante</string>
+    <string name="onboarding_step_overlay_desc">Mantém Iniciar, Parar e Parada de Emergência visíveis sobre qualquer app.</string>
+    <string name="onboarding_step_point_title">3. Definir Ponto Alvo</string>
+    <string name="onboarding_step_point_desc">Toque em qualquer lugar da área abaixo para escolher sua primeira coordenada.</string>
+    <string name="onboarding_tap_to_place_hint">Toque nesta caixa para definir o ponto alvo</string>
+    <string name="onboarding_point_set_fmt">Alvo definido em (%1$d, %2$d)</string>
+    <string name="onboarding_finish_and_start">Concluir e Iniciar FreeRun</string>
+    <string name="onboarding_skip_to_app">Ir para a Bancada</string>
+    <string name="onboarding_completed_badge">Configuração concluída</string>
+
+    <!-- Modes & Presets -->
+    <string name="modes_title">Modos de Clique</string>
+    <string name="modes_presets_title">Modelos Rápidos</string>
+    <string name="preset_reading_scroller">Rolagem Automática de Leitura</string>
+    <string name="preset_reading_scroller_desc">Deslizamento suave a cada poucos segundos para leitura sem usar as mãos.</string>
+    <string name="preset_hold_to_charge">Pressionamento Contínuo</string>
+    <string name="preset_hold_to_charge_desc">Contato LongClick mantido continuamente até você tocar em Parar.</string>
+    <string name="preset_multi_zone_sweep">Varredura Multizona</string>
+    <string name="preset_multi_zone_sweep_desc">Agenda Multipoint alternando entre zonas de toque independentes.</string>
+    <string name="preset_burst_tapper">Rajada Rápida</string>
+    <string name="preset_burst_tapper_desc">Cadência rápida em FreeRun limitada pelo teto do backend ativo.</string>
+
+    <string name="mode_name_freerun">FreeRun</string>
+    <string name="mode_name_multipoint">Multipoint</string>
+    <string name="mode_name_synchronous">Synchronous</string>
+    <string name="mode_name_longclick">LongClick</string>
+    <string name="mode_name_replay">Replay</string>
+    <string name="mode_name_slidingclick">SlidingClick</string>
+    <string name="mode_name_perimeterclick">PerimeterClick</string>
+    <string name="mode_name_regionclick">RegionClick</string>
+
+    <string name="mode_desc_freerun">Toques repetidos em um ponto com intervalo constante.</string>
+    <string name="mode_desc_multipoint">Vários pontos, cada um com seu próprio intervalo e deslocamento de fase.</string>
+    <string name="mode_desc_synchronous">Vários pontos compartilhando a mesma agenda e disparados juntos.</string>
+    <string name="mode_desc_longclick">Um contato mantido continuamente entre limites de gesto até parar.</string>
+    <string name="mode_desc_replay">Reproduz uma sequência temporal de Macro gravada.</string>
+    <string name="mode_desc_slidingclick">Um contato pressionado percorrendo um caminho ordenado de vários pontos.</string>
+    <string name="mode_desc_perimeterclick">Toques avançando em sequência pelo contorno de uma região.</string>
+    <string name="mode_desc_regionclick">Toques distribuídos uniformemente dentro da região selecionada.</string>
+
+    <string name="mode_pick_points_btn">Escolher Pontos</string>
+    <string name="mode_pick_region_btn">Escolher Região</string>
+    <string name="mode_pick_path_btn">Escolher Caminho</string>
+    <string name="mode_points_count_fmt">%1$d ponto(s) configurado(s)</string>
+    <string name="mode_region_summary_fmt">Região: (%1$d, %2$d) até (%3$d, %4$d)</string>
+    <string name="mode_region_unset">Nenhuma região selecionada ainda</string>
+    <string name="mode_path_summary_fmt">Caminho com %1$d pontos de passagem</string>
+    <string name="mode_path_unset">Nenhum caminho selecionado ainda</string>
+    <string name="mode_select_macro_label">Selecionar Macro</string>
+    <string name="mode_no_macros_available">Nenhuma macro salva ainda. Grave uma no Gravador.</string>
+    <string name="mode_macro_selected_fmt">Macro: %1$s (%2$d passos)</string>
+    <string name="mode_macro_rescale_warning_fmt">Capturada em %1$dx%2$d; tela atual é %3$dx%4$d (escala %5$.2fx, %6$.2fx).</string>
+    <string name="mode_macro_same_screen">A macro corresponde às dimensões atuais da tela (1.00x).</string>
+    <string name="mode_period_ms_label">Intervalo (ms)</string>
+    <string name="mode_contact_duration_ms_label">Duração do contato (ms)</string>
+    <string name="mode_perimeter_step_px_label">Passo do perímetro (px)</string>
+    <string name="mode_point_schedule_fmt">Ponto %1$d · período %2$d ms · fase %3$d ms</string>
+    <string name="mode_save_as_profile">Salvar como Perfil</string>
+    <string name="mode_preview_overlay_toggle">Prévia Visual na Tela</string>
+    <string name="mode_backend_comparison_fmt">Ativo %1$s vs piso %2$s</string>
+
+    <!-- PointPicker -->
+    <string name="point_picker_title">Escolher Pontos Alvo</string>
+    <string name="point_picker_instructions">Toque na tela para adicionar pontos. Reordene ou exclua abaixo.</string>
+    <string name="point_picker_count_fmt">%1$d / %2$d pontos</string>
+    <string name="point_picker_exceeds_limit_fmt">Quantidade de pontos (%1$d) excede o limite do backend ativo (%2$d).</string>
+    <string name="point_picker_clear_all">Limpar Tudo</string>
+    <string name="point_picker_done">Concluir</string>
+    <string name="point_picker_empty">Nenhum ponto colocado ainda. Toque na tela acima.</string>
+    <string name="point_picker_item_fmt">Ponto %1$d: (%2$d, %3$d)</string>
+
+    <!-- RegionPicker -->
+    <string name="region_picker_title">Escolher Região Alvo</string>
+    <string name="region_picker_instructions">Arraste na diagonal pela tela para definir o retângulo alvo.</string>
+    <string name="region_picker_dimensions_fmt">(%1$d, %2$d) até (%3$d, %4$d) · %5$dx%6$d px</string>
+    <string name="region_picker_degenerate_error">A região precisa ter largura e altura maiores que zero.</string>
+    <string name="region_picker_done">Concluir</string>
+    <string name="region_picker_clear">Limpar</string>
+
+    <!-- PathPicker -->
+    <string name="path_picker_title">Escolher Caminho de Deslize</string>
+    <string name="path_picker_instructions">Toque ou arraste pontos em ordem para traçar o caminho do SlidingClick.</string>
+    <string name="path_picker_count_fmt">%1$d / %2$d pontos</string>
+    <string name="path_picker_too_short_error">O caminho exige pelo menos 2 pontos de passagem.</string>
+    <string name="path_picker_limit_reached_fmt">Limite máximo de %1$d pontos atingido.</string>
+    <string name="path_picker_done">Concluir</string>
+    <string name="path_picker_clear">Limpar</string>
+
+    <!-- Humanizer -->
+    <string name="humanizer_title">Humanizer</string>
+    <string name="humanizer_enabled_label">Ativar Humanizer</string>
+    <string name="humanizer_radius_fmt">Raio de posição: %1$d px</string>
+    <string name="humanizer_deviation_fmt">Desvio de intervalo: %1$d por cento</string>
+    <string name="humanizer_distribution_label">Formato da distribuição</string>
+    <string name="humanizer_dist_uniform">Uniforme</string>
+    <string name="humanizer_dist_triangular">Triangular</string>
+    <string name="humanizer_preview_label">Prévia da Dispersão de Amostras</string>
+    <string name="humanizer_honest_notice_title">O que o Humanizer faz</string>
+    <string name="humanizer_honest_notice_body">O Humanizer aplica variação limitada às coordenadas e intervalos ao redor do alvo. O Klicker continua visível ao Android e aos apps pelos sinais padrão de acessibilidade e entrada.</string>
+    <string name="humanizer_disabled_repro_note">Quando desativado, uma semente e configuração fixas geram um plano idêntico em bits.</string>
+    <string name="humanizer_granularity_note_fmt">Granularidade de posição do backend ativo: %1$.1f px</string>
+
+    <!-- Backends -->
+    <string name="backends_title">Backends de Entrada</string>
+    <string name="backends_preference_label">Política de Seleção de Backend</string>
+    <string name="backend_pref_auto">Automático (Mais Rápido Disponível)</string>
+    <string name="backend_pref_a11y">Fixar Accessibility</string>
+    <string name="backend_pref_shizuku">Fixar Shizuku</string>
+    <string name="backend_pref_root">Fixar Root</string>
+    <string name="backend_name_a11y">Acessibilidade</string>
+    <string name="backend_name_shizuku">Shizuku</string>
+    <string name="backend_name_root">Root</string>
+    <string name="backend_max_contacts_fmt">Máximo de contatos simultâneos: %1$d</string>
+    <string name="backend_max_duration_fmt">Duração máxima de gesto: %1$d ms</string>
+    <string name="backend_min_duration_fmt">Duração mínima de contato: %1$d ms</string>
+    <string name="backend_granularity_fmt">Granularidade de posição: %1$.1f px</string>
+    <string name="backend_shizuku_request_perm">Solicitar Permissão do Shizuku</string>
+    <string name="backend_shizuku_absent_note">O Shizuku não está instalado ou seu serviço binder não está em execução.</string>
+    <string name="backend_shizuku_unauth_note">O Shizuku está em execução, mas a permissão para o Klicker ainda não foi concedida.</string>
+    <string name="backend_root_optional_note">O Root é totalmente opcional e nunca solicitado automaticamente. O Accessibility funciona em qualquer aparelho original.</string>
+    <string name="backend_pinned_degraded_fmt">O backend fixado %1$s está indisponível; operando temporariamente via %2$s.</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Perfis</string>
+    <string name="profiles_save_current_title">Salvar Configuração Ativa</string>
+    <string name="profiles_name_hint">Nome do perfil</string>
+    <string name="profiles_target_package_label">Pacote do App Alvo (Opcional)</string>
+    <string name="profiles_target_none">Qualquer app (sem filtro de alvo)</string>
+    <string name="profiles_pick_app">Escolher App Instalado</string>
+    <string name="profiles_manual_package_hint">com.exemplo.app</string>
+    <string name="profiles_app_picker_title">Escolher App Alvo</string>
+    <string name="profiles_app_picker_empty">Nenhum app inicializável retornado pela consulta do sistema.</string>
+    <string name="profiles_empty">Nenhum perfil salvo ainda.</string>
+    <string name="profiles_arm_btn">Armar</string>
+    <string name="profiles_load_btn">Carregar</string>
+    <string name="profiles_duplicate_btn">Duplicar</string>
+    <string name="profiles_export_bundle">Exportar Pacote</string>
+    <string name="profiles_import_bundle">Importar Pacote</string>
+    <string name="profiles_bundle_exported_fmt">Exportado(s) %1$d perfil(is) e %2$d macro(s).</string>
+    <string name="profiles_bundle_imported_fmt">Importado(s) %1$d perfil(is) e %2$d macro(s).</string>
+    <string name="profiles_safety_summary_title">Resumo de Segurança do Perfil</string>
+    <string name="profiles_safety_bounds_fmt">Limites: %1$s</string>
+    <string name="profiles_safety_headroom_fmt">Pontos %1$d / %2$d contatos máx. do backend</string>
+    <string name="profiles_safety_humanizer_fmt">Humanizer %1$s · raio %2$d px · ±%3$d por cento</string>
+    <string name="profiles_validation_illegal_fmt">Não pode executar no backend atual: %1$s</string>
+    <string name="profiles_activation_note">Abrir um app vinculado arma o Perfil automaticamente, mas nunca inicia toques até você pressionar Iniciar.</string>
+
+    <!-- Recorder -->
+    <string name="recorder_title">Gravador de Macro</string>
+    <string name="recorder_limitation_passthrough">No Android 14+, a captura com passagem grava seus toques enquanto o app abaixo responde normalmente.</string>
+    <string name="recorder_limitation_consuming">No Android 10–13, a camada de captura consome os toques e o app abaixo não reage durante a gravação.</string>
+    <string name="recorder_macro_name_hint">Nome da macro</string>
+    <string name="recorder_start_capture">Iniciar Captura</string>
+    <string name="recorder_stop_capture">Parar Captura</string>
+    <string name="recorder_discard_capture">Descartar Captura</string>
+    <string name="recorder_save_macro">Salvar Macro</string>
+    <string name="recorder_state_idle">Gravador pronto</string>
+    <string name="recorder_state_recording_fmt">Gravação em andamento (%1$d passos)…</string>
+    <string name="recorder_state_captured_fmt">Captura não salva (%1$s): %2$d passos prontos para salvar</string>
+    <string name="recorder_saved_macros_title">Macros Salvas</string>
+    <string name="recorder_macros_empty">Nenhuma macro salva ainda.</string>
+    <string name="recorder_macro_meta_fmt">%1$d passos · %2$dx%3$d px</string>
+    <string name="recorder_replay_macro_btn">Carregar no Replay</string>
+
+    <!-- Cosmetics -->
+    <string name="cosmetics_title">Cosméticos</string>
+    <string name="cosmetics_visual_only_notice">Cosméticos alteram apenas a aparência, cores e ícones da sobreposição. Todos os modos, velocidades e perfis são gratuitos em todas as compilações.</string>
+    <string name="cosmetics_cat_skins">Visuais da Sobreposição</string>
+    <string name="cosmetics_cat_palettes">Paletas de Destaque</string>
+    <string name="cosmetics_cat_icons">Conjuntos de Ícones</string>
+    <string name="cosmetics_cat_hud">Estilos de HUD</string>
+    <string name="cosmetics_unlocked">Desbloqueado</string>
+    <string name="cosmetics_selected">Selecionado</string>
+    <string name="cosmetics_unlock_free">Desbloquear (Grátis)</string>
+    <string name="cosmetics_select_btn">Selecionar</string>
+    <string name="cosmetics_item_label_fmt">%1$s · %2$s</string>
+    <string name="cosmetics_palette_item_fmt">Paleta #%1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_locale_title">Idioma</string>
+    <string name="settings_locale_system">Seguir o Sistema</string>
+    <string name="settings_locale_en">Inglês (English)</string>
+    <string name="settings_locale_pt_br">Português (Brasil)</string>
+    <string name="settings_locale_es">Espanhol</string>
+    <string name="settings_overlay_title">Sobreposição Flutuante</string>
+    <string name="settings_overlay_show">Mostrar Sobreposição</string>
+    <string name="settings_overlay_hide">Ocultar Sobreposição</string>
+    <string name="settings_overlay_reset_position">Redefinir Posição da Sobreposição</string>
+    <string name="settings_overlay_pos_fmt">Posição salva: (%1$d, %2$d)</string>
+    <string name="settings_boot_title">Prontidão na Inicialização</string>
+    <string name="settings_boot_restore_overlay">Restaurar sobreposição após reinício</string>
+    <string name="settings_boot_rearm_profile">Rearmar último perfil vinculado após reinício</string>
+    <string name="settings_boot_never_autostart_note">Garantia de segurança: o Klicker apenas restaura a prontidão na inicialização e nunca inicia toques automaticamente.</string>
+    <string name="settings_cues_title">Sinais de Retorno</string>
+    <string name="settings_cue_visual_pulse">Pulso visual ao despachar contato</string>
+    <string name="settings_cue_haptic">Pulso háptico sutil ao despachar contato</string>
+    <string name="settings_cues_rate_note">Os sinais pausam automaticamente em altas taxas para manter o despacho sem alocações.</string>
+    <string name="settings_humanizer_defaults_summary_fmt">Padrões: %1$s · raio %2$d px · ±%3$d por cento</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_title">Diagnóstico</string>
+    <string name="diagnostics_export_btn">Exportar Diagnóstico</string>
+    <string name="diagnostics_exported_msg">Registro de diagnóstico exportado.</string>
+    <string name="diagnostics_filter_label">Filtrar eventos</string>
+    <string name="diagnostics_filter_all">Todos</string>
+    <string name="diagnostics_filter_errors">Erros</string>
+    <string name="diagnostics_filter_lifecycle">Ciclo de vida</string>
+    <string name="diagnostics_filter_permissions">Permissões</string>
+    <string name="diagnostics_empty">Nenhum evento de diagnóstico registrado ainda.</string>
+    <string name="diagnostics_redaction_note">Anel limitado a 200 eventos. Nomes de pacotes e coordenadas de toque são omitidos na gravação.</string>
+    <string name="diagnostics_unclean_banner_title">Encerramento Inesperado Detectado</string>
+    <string name="diagnostics_unclean_banner_body_fmt">Último perfil ativo: %1$s. Todos os contatos foram liberados na finalização.</string>
+
+    <!-- Resilience -->
+    <string name="resilience_title">Resiliência e Capacidades</string>
+    <string name="resilience_capabilities_title">Capacidades Atuais</string>
+    <string name="resilience_cap_accessibility">Serviço de Acessibilidade</string>
+    <string name="resilience_cap_overlay">Permissão de Sobreposição Flutuante</string>
+    <string name="resilience_cap_notifications">Permissão de Notificações</string>
+    <string name="resilience_cap_battery">Isenção de Bateria</string>
+    <string name="resilience_cap_backend_a11y">Backend Accessibility</string>
+    <string name="resilience_cap_backend_shizuku">Backend Shizuku</string>
+    <string name="resilience_cap_backend_root">Backend Root</string>
+    <string name="resilience_battery_title">Otimização de Bateria</string>
+    <string name="resilience_battery_exempt_on">Irrestrito (Isento de otimização de bateria)</string>
+    <string name="resilience_battery_exempt_off">Otimizado (o modo Doze pode pausar o serviço)</string>
+    <string name="resilience_battery_open_settings">Abrir Ajustes de Otimização de Bateria</string>
+    <string name="resilience_battery_no_settings_handler">Nenhuma tela de ajustes de otimização de bateria disponível nesta ROM.</string>
+    <string name="resilience_battery_honest_disclaimer">A isenção de bateria reduz interrupções do modo Doze do Android, embora gerenciadores de processos de fabricantes ainda possam encerrar o serviço de acessibilidade.</string>
+    <string name="resilience_oem_title_fmt">Orientação do Dispositivo (%1$s)</string>
+    <string name="resilience_oem_xiaomi">MIUI / HyperOS: ative o Início Automático para o Klicker, defina Economia de bateria como Sem restrições e fixe o app nos Recentes.</string>
+    <string name="resilience_oem_samsung">One UI: adicione o Klicker a Aplicativos nunca suspensos em Assistência do aparelho &gt; Bateria &gt; Limites de uso em segundo plano.</string>
+    <string name="resilience_oem_oneplus_oppo">ColorOS / OxygenOS: permita Inicialização automática e desative o congelamento em segundo plano no gerenciamento de bateria do app.</string>
+    <string name="resilience_oem_huawei_honor">EMUI / MagicOS: altere Inicialização do app de Automático para Gerenciar manualmente e mantenha as três chaves ativas.</string>
+    <string name="resilience_oem_vivo">FuntouchOS / OriginOS: permita Alto consumo de energia em segundo plano e Início automático no iManager.</string>
+    <string name="resilience_oem_generic">Verifique os ajustes de bateria do aparelho para isentar o Klicker de restrições em segundo plano e manter o serviço de acessibilidade ativo.</string>
+    <string name="resilience_notif_degraded_note">Notificações negadas: o atalho Parar na notificação está desativado, enquanto o controle Parar na sobreposição flutuante segue ativo.</string>
+    <string name="resilience_boot_status_fmt">Sinalizadores de boot — Restaurar sobreposição: %1$s · Rearmar perfil: %2$s</string>
+
+    <!-- Wave 1B / Wave 2: Drawer & Top Bar -->
+    <string name="cd_open_drawer">Abrir menu de navegação</string>
+    <string name="cd_cycle_theme">Alternar modo de tema</string>
+    <string name="drawer_section_workspace">Área de Trabalho</string>
+    <string name="drawer_section_tools">Ferramentas e Sistema</string>
+    <string name="drawer_theme_label">Tema</string>
+
+    <!-- Wave 1B / Wave 2: Theme Modes -->
+    <string name="settings_theme_title">Aparência e Tema</string>
+    <string name="theme_mode_system">Sistema</string>
+    <string name="theme_mode_dark">Escuro</string>
+    <string name="theme_mode_dim">Atenuado</string>
+    <string name="theme_mode_light">Claro</string>
+    <string name="theme_mode_system_desc">Seguir a aparência do sistema Android</string>
+    <string name="theme_mode_dark_desc">Chassi escuro Obsidian de alto contraste</string>
+    <string name="theme_mode_dim_desc">Chassi escuro Graphite suavizado</string>
+    <string name="theme_mode_light_desc">Chassi claro Alabaster para luz do dia</string>
+
+    <!-- Wave 1B: Mapped McError Reason Codes -->
+    <string name="err_reason_no_backend">Ative Acessibilidade, Shizuku ou Root em Backends</string>
+    <string name="err_reason_service_disabled">O serviço de acessibilidade está desativado</string>
+    <string name="err_reason_not_armed">O controlador precisa estar armado antes de iniciar</string>
+    <string name="err_reason_illegal_state_idle">O controlador está ocioso e não está pronto para executar</string>
+    <string name="err_reason_invalid_config">A configuração ativa é inválida</string>
+    <string name="err_reason_permission_revoked">A permissão necessária foi revogada</string>
+    <string name="err_reason_dispatch_failed">Falha ao despachar o gesto</string>
+    <string name="err_reason_not_granted">A permissão ainda não foi concedida</string>
+    <string name="err_reason_helper_unavailable">O serviço auxiliar privilegiado está indisponível</string>
+    <string name="err_reason_cancelled">A operação foi cancelada</string>
+    <string name="err_reason_timeout">Tempo limite da operação esgotado</string>
+    <string name="err_reason_unknown">Erro desconhecido</string>
+
+    <!-- Wave 2: Backend Boundary State Badges -->
+    <string name="backend_state_selected">Selecionado</string>
+    <string name="backend_state_available">Disponível</string>
+    <string name="backend_state_degraded">Degradado</string>
+    <string name="backend_state_unauthorized">Não autorizado</string>
+    <string name="backend_state_failed">Com falha</string>
+    <string name="backend_state_unavailable">Indisponível</string>
+    <string name="backend_probing">Sondando…</string>
+
+    <!-- Wave 2: 22 Localized Cosmetic Display Names -->
+    <string name="cosmetic_skin_pill">Pílula</string>
+    <string name="cosmetic_skin_compact_orb">Orbe Compacto</string>
+    <string name="cosmetic_skin_docked_bar">Barra Acoplada</string>
+    <string name="cosmetic_skin_minimal_ring">Anel Minimalista</string>
+    <string name="cosmetic_skin_tactical_crosshair">Mira Tática</string>
+    <string name="cosmetic_skin_corner_tab">Aba de Canto</string>
+
+    <string name="cosmetic_palette_cobalt">Cobalto</string>
+    <string name="cosmetic_palette_emerald">Esmeralda</string>
+    <string name="cosmetic_palette_amber">Âmbar</string>
+    <string name="cosmetic_palette_crimson">Rosa Carmesim</string>
+    <string name="cosmetic_palette_violet">Violeta</string>
+    <string name="cosmetic_palette_cyan">Ciano</string>
+    <string name="cosmetic_palette_forge_industrial">Forja Industrial</string>
+    <string name="cosmetic_palette_phosphor_scope">Osciloscópio Fósforo</string>
+
+    <string name="cosmetic_icons_geometric">Geométrico</string>
+    <string name="cosmetic_icons_tactile">Tátil</string>
+    <string name="cosmetic_icons_high_contrast">Alto Contraste</string>
+    <string name="cosmetic_icons_accessibility_large">Acessibilidade Grande</string>
+
+    <string name="cosmetic_hud_flat">Plano</string>
+    <string name="cosmetic_hud_outlined">Contornado</string>
+    <string name="cosmetic_hud_elevated">Elevado</string>
+    <string name="cosmetic_hud_compact">HUD Compacto</string>
+
+    <!-- Wave 2: Mode Config, Confirmations, Undo, Overlay, Diagnostics, Harness -->
+    <string name="mode_phase_ms_label">Deslocamento de fase (ms)</string>
+
+    <string name="confirm_delete_profile_title">Excluir perfil?</string>
+    <string name="confirm_delete_profile_body">Este perfil será removido dos perfis salvos. Você pode desfazer logo após excluir.</string>
+    <string name="confirm_delete_macro_title">Excluir macro?</string>
+    <string name="confirm_delete_macro_body">Esta macro será removida das macros salvas. Você pode desfazer logo após excluir.</string>
+    <string name="confirm_import_bundle_title">Importar pacote?</string>
+    <string name="confirm_import_bundle_body">A importação mesclará os perfis e macros do pacote na sua biblioteca.</string>
+    <string name="confirm_reset_overlay_title">Redefinir posição da sobreposição?</string>
+    <string name="confirm_reset_overlay_body">A sobreposição flutuante voltará para suas coordenadas padrão na tela.</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="snackbar_profile_deleted">Perfil excluído</string>
+    <string name="snackbar_macro_deleted">Macro excluída</string>
+
+    <string name="overlay_collapse">Recolher sobreposição</string>
+    <string name="overlay_expand">Expandir sobreposição</string>
+    <string name="overlay_idle_label">Pronto</string>
+
+    <string name="diag_level_info">Informação</string>
+    <string name="diag_level_warn">Aviso</string>
+    <string name="diag_level_error">Erro</string>
+
+    <string name="harness_metric_contacts">Contatos</string>
+    <string name="harness_metric_rate">Taxa</string>
+    <string name="harness_metric_backend">Backend ativo</string>
+    <string name="harness_reticle_label">Mira do alvo</string>
+
+    <!-- UX Overhaul: Active Session Banner -->
+    <string name="action_launch_controller">Abrir Controlador</string>
+    <string name="action_close_controller">Fechar Controlador</string>
+    <string name="status_ready_pill">Pronto</string>
+
+    <!-- UX Overhaul: Hero Home Launchpad -->
+    <string name="launchpad_title">Painel Inicial</string>
+    <string name="launchpad_mode_single_title">Ponto Único</string>
+    <string name="launchpad_mode_single_desc">Um alvo de toque em intervalo fixo</string>
+    <string name="launchpad_mode_multi_title">Múltiplos Pontos</string>
+    <string name="launchpad_mode_multi_desc">Encadeie alvos numerados em sequência</string>
+    <string name="launchpad_mode_swipe_title">Caminho de Deslize</string>
+    <string name="launchpad_mode_swipe_desc">Deslize por um caminho ordenado de pontos</string>
+    <string name="launchpad_mode_hold_title">Toque Longo</string>
+    <string name="launchpad_mode_hold_desc">Mantenha um contato até parar</string>
+    <string name="launchpad_advanced_modes_link">Todos os 8 modos e modelos</string>
+    <string name="launchpad_quick_interval_label">Intervalo rápido</string>
+    <string name="launchpad_cta_launch">Abrir Controlador Flutuante</string>
+    <string name="launchpad_cta_close">Fechar Controlador Flutuante</string>
+    <string name="launchpad_shortcut_profiles">Perfis</string>
+    <string name="launchpad_shortcut_recorder">Gravador</string>
+    <string name="launchpad_shortcut_themes">Temas</string>
+    <string name="launchpad_cps_bench_title">Bancada de Teste CPS</string>
+    <string name="launchpad_cps_bench_subtitle">Meça toques injetados reais e latência</string>
+    <string name="launchpad_ready_missing_title">Permissões necessárias antes de iniciar</string>
+    <string name="launchpad_ready_enable_a11y">Ativar Acessibilidade</string>
+    <string name="launchpad_ready_enable_overlay">Permitir Sobreposição</string>
+
+    <!-- UX Overhaul: Guided 3-Step Wizard -->
+    <string name="wizard_step_1_label">Acessibilidade</string>
+    <string name="wizard_step_2_label">Sobreposição</string>
+    <string name="wizard_step_3_label">Primeiro Alvo</string>
+    <string name="wizard_demo_hint">Toque na área de prévia para definir seu primeiro alvo</string>
+    <string name="wizard_step_1_title">Ative a Acessibilidade</string>
+    <string name="wizard_step_1_body">Necessário para o Klicker executar gestos de toque sob seu comando.</string>
+    <string name="wizard_step_1_cta">Abrir Acessibilidade</string>
+    <string name="wizard_step_2_title">Permita o Controlador Flutuante</string>
+    <string name="wizard_step_2_body">Permite exibir marcadores de alvo e controles Iniciar/Parar sobre qualquer app.</string>
+    <string name="wizard_step_2_cta">Conceder Sobreposição</string>
+    <string name="wizard_step_3_title">Defina seu Primeiro Alvo</string>
+    <string name="wizard_step_3_body">Toque em qualquer ponto da área abaixo e inicie.</string>
+
+    <!-- UX Overhaul: 52dp Overlay Rail & TargetQuickPopover -->
+    <string name="overlay_add_target">Adicionar alvo</string>
+    <string name="overlay_remove_target">Remover alvo</string>
+    <string name="overlay_toggle_targets">Mostrar ou ocultar alvos</string>
+    <string name="overlay_quick_config">Ajustes rápidos</string>
+    <string name="overlay_close">Fechar sobreposição</string>
+    <string name="overlay_drag_collapse">Arraste ou toque para recolher</string>
+    <string name="target_popover_edit_title_fmt">Editar Alvo #%1$d</string>
+    <string name="target_popover_global_title">Temporização Rápida</string>
+    <string name="target_popover_interval_label">Intervalo</string>
+    <string name="target_popover_duration_label">Duração do toque</string>
+    <string name="target_popover_fast_interval_note">Intervalos muito curtos podem ser limitados pelo backend ativo. Pressione Ligar ou Volume a qualquer momento para parar.</string>
+    <string name="target_popover_safe_floor_note">Proteção ativa: mínimo de 1 ms (com intervalo automático de 1 ms entre toques para evitar falhas do Android). Toque em Parar, Volume ou Ligar.</string>
+    <string name="target_popover_remove">Remover</string>
+    <string name="target_popover_done">Concluir</string>
+    <string name="unit_ms">ms</string>
+    <string name="unit_sec">seg</string>
+
+    <!-- UX Overhaul: Profiles -->
+    <string name="profiles_load_and_launch">Carregar e Abrir</string>
+
+    <!-- Hardware safety stop reasons -->
+    <string name="err_reason_screen_off">Tela desligada</string>
+    <string name="err_reason_volume_key">Botão de volume pressionado</string>
+
+    <!-- Overlay Save / Close -->
+    <string name="overlay_save_close">Salvar ou fechar</string>
+    <string name="overlay_save_profile">Salvar perfil</string>
+    <string name="overlay_profile_saved">Perfil salvo</string>
+    <string name="overlay_save_popover_title">Controlador flutuante</string>
+    <string name="overlay_save_popover_name_hint">Nome do perfil</string>
+
+    <!-- Steps Mode & Looping -->
+    <string name="mode_steps_name">Etapas</string>
+    <string name="mode_steps_desc">Clica em uma sequência de alvos etapa por etapa com pausas personalizadas e rastreamento inteligente opcional.</string>
+    <string name="steps_smart_mode_label">Mira inteligente de UI</string>
+    <string name="steps_smart_mode_desc">Rastreia a caixa original da interface pela estrutura mesmo se ela se mover (nunca lê texto ou senhas). Desative para coordenadas manuais.</string>
+    <string name="steps_add_step">Adicionar etapa</string>
+    <string name="steps_step_title_fmt">Etapa %1$d</string>
+    <string name="steps_wait_before_ms_label">Esperar antes do clique (ms)</string>
+    <string name="steps_smart_locked_badge">Caixa UI travada</string>
+    <string name="steps_manual_badge">Ponto manual</string>
+    <string name="steps_empty_hint">Adicione pelo menos uma etapa para montar sua sequência.</string>
+    <string name="loop_section_title">Repetição</string>
+    <string name="loop_forever_label">Repetir continuamente</string>
+    <string name="loop_count_label">Ciclos de repetição</string>
+
+    <!-- Onboarding Restricted Settings & Privacy -->
+    <string name="onboarding_restricted_title">Chave bloqueada no Android 13+?</string>
+    <string name="onboarding_restricted_body">O Android bloqueia Acessibilidade em apps instalados fora da loja até liberar. Toque em Abrir Info do App → ⋮ (canto superior direito) → Permitir configurações restritas e volte aqui.</string>
+    <string name="onboarding_open_app_info">Abrir Info do App</string>
+    <string name="onboarding_privacy_smart_note">O modo Etapas Inteligentes inspeciona apenas limites e IDs de elementos — nunca texto, senhas ou teclas.</string>
+
+    <!-- About & Authors -->
+    <string name="nav_authors">Sobre e Autores</string>
+    <string name="authors_hero_title">Feito contra anúncios abusivos e paywalls</string>
+    <string name="authors_hero_body">Todos os modos, predefinições, backends e temas do Klicker são gratuitos para sempre. Sem assinaturas abusivas, sem velocidade trancada e sem telemetria oculta.</string>
+    <string name="authors_creator_heading">Autor</string>
+    <string name="authors_creator_name">Criado por Protoncracker</string>
+    <string name="authors_creator_bio">Pesquisador de segurança, desenvolvedor open-source e criador de ferramentas de privacidade focado em software rápido, honesto e que respeita o usuário.</string>
+    <string name="authors_support_heading">Apoie o movimento</string>
+    <string name="authors_support_body">Ajude a manter utilitários limpos, open-source e livres de anúncios abusivos. Dê uma estrela no repositório, compartilhe o Klicker, reporte bugs ou conheça mais projetos.</string>
+    <string name="authors_btn_website">Visitar protoncracker.com</string>
+    <string name="authors_btn_github">Abrir GitHub (@Protoncracker)</string>
+    <string name="authors_license_note">Código aberto sob GNU GPLv3 · Tudo grátis, sem anúncios</string>
+    <string name="authors_eyebrow">Movimento open-source</string>
+    <string name="authors_pledge_no_paywalls">Sem paywalls</string>
+    <string name="authors_pledge_no_adslop">Sem anúncios abusivos</string>
+    <string name="authors_pledge_open_source">GPLv3 para sempre</string>
+    <string name="authors_monthly_label">Apoio mensal</string>
+    <string name="authors_featured_badge">Destaque</string>
+    <string name="authors_sponsors_title">Patrocinar no GitHub</string>
+    <string name="authors_sponsors_desc">Sem taxas de plataforma — vai direto para ferramentas livres</string>
+    <string name="authors_patreon_title">Apoiar no Patreon</string>
+    <string name="authors_patreon_desc">Assinatura mensal para apoiar projetos independentes</string>
+    <string name="authors_onetime_label">Doações avulsas e privacidade</string>
+    <string name="authors_kofi_title">Apoiar no Ko-fi</string>
+    <string name="authors_bmc_title">Pagar um café</string>
+    <string name="authors_paypal_title">Enviar via PayPal</string>
+    <string name="authors_monero_title">Doar com Monero</string>
+    <string name="authors_pix_title">Pix instantâneo (Brasil)</string>
+    <string name="authors_pix_copy_btn">Copiar chave</string>
+    <string name="authors_pix_copied">Copiado</string>
+    <string name="authors_all_options_btn">Ver todas as opções e ranking de apoiadores</string>
+    <string name="authors_btn_discord">Entrar no Discord</string>
+    <string name="authors_free_help_heading">Como ajudar sem gastar</string>
+    <string name="authors_free_help_body">Não precisa doar — compartilhar o Klicker ou dar estrela no repositório ajuda mais pessoas a abandonar apps cheios de anúncios.</string>
+    <string name="authors_share_btn">Compartilhar Klicker</string>
+    <string name="authors_star_btn">Dar estrela no GitHub</string>
+    <string name="authors_share_text">Conheça o Klicker — um autoclicker Android rápido, open-source e sem paywalls ou anúncios abusivos: %1$s</string>
+    <string name="authors_version_fmt">ver. %1$s</string>
+
+    <!-- Configurable hardware panic-stop keys -->
+    <string name="settings_panic_keys_title">Teclas de Parada de Emergência</string>
+    <string name="settings_panic_keys_subtitle">Gatilhos físicos que param imediatamente os cliques ativos</string>
+    <string name="settings_panic_key_power">Botão Ligar / Desligar Tela</string>
+    <string name="settings_panic_key_vol_up">Aumentar Volume</string>
+    <string name="settings_panic_key_vol_down">Diminuir Volume</string>
+    <string name="settings_panic_keys_min_one_note">Pelo menos uma tecla de emergência deve permanecer ativada.</string>
+</resources>

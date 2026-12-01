@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Runtime -->
+    <string name="app_name">Klicker</string>
+    <string name="boot_channel_name">Boot readiness</string>
+    <string name="boot_ready_title">Klicker is ready</string>
+    <string name="boot_ready_body">Readiness restored after restart. Tap Start manually when you want to run.</string>
+    <string name="overlay_start">Start</string>
+    <string name="overlay_pause">Pause</string>
+    <string name="overlay_resume">Resume</string>
+    <string name="overlay_stop">Stop</string>
+    <string name="overlay_emergency">E-STOP</string>
+    <string name="overlay_preview">Preview</string>
+    <string name="overlay_profiles">Profiles</string>
+    <string name="overlay_passthrough_on">Pass-through capture active (Android 14+): apps beneath still receive touches.</string>
+    <string name="overlay_passthrough_fallback">Touch-consuming capture active: apps beneath will not react until capture stops.</string>
+    <string name="capture_stop_save">Stop &amp; Save</string>
+    <string name="capture_cancel">Cancel</string>
+    <string name="capture_counter_fmt">%1$d contacts · %2$.1fs</string>
+
+    <!-- Navigation & Content Descriptions -->
+    <string name="nav_harness">Launch</string>
+    <string name="nav_onboarding">Setup Guide</string>
+    <string name="nav_modes">Modes</string>
+    <string name="nav_humanizer">Humanizer</string>
+    <string name="nav_backends">Backends</string>
+    <string name="nav_profiles">Profiles</string>
+    <string name="nav_recorder">Recorder</string>
+    <string name="nav_cosmetics">Cosmetics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_resilience">Resilience</string>
+    <string name="nav_more">More</string>
+    <string name="cd_nav_icon">Navigate to %1$s</string>
+    <string name="cd_emergency_stop">Emergency stop and release all contacts</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_move_up">Move up</string>
+    <string name="cd_move_down">Move down</string>
+    <string name="cd_preview_canvas">Interactive target preview canvas</string>
+    <string name="cd_status_badge">Status indicator</string>
+    <string name="cd_color_swatch">Color swatch</string>
+
+    <!-- RunState, Actions, & Shared Status -->
+    <string name="run_state_idle">Idle</string>
+    <string name="run_state_armed">Armed</string>
+    <string name="run_state_running">Running</string>
+    <string name="run_state_paused">Paused</string>
+    <string name="run_state_stopping">Stopping</string>
+    <string name="run_state_failed">Failed</string>
+
+    <string name="action_arm">Arm</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_emergency_stop">Emergency Stop</string>
+    <string name="action_reprobe">Re-probe</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_show_overlay">Show Overlay</string>
+    <string name="action_hide_overlay">Hide Overlay</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+
+    <string name="status_active_backend_fmt">Backend: %1$s</string>
+    <string name="status_ceiling_fmt">Ceiling: %1$.1f taps/s</string>
+    <string name="status_ceiling_unmeasured">Ceiling: unmeasured</string>
+    <string name="status_probed_at_fmt">Probed at %1$s</string>
+    <string name="status_run_state_fmt">State: %1$s</string>
+    <string name="status_contacts_elapsed_fmt">%1$d contacts · %2$.2fs</string>
+    <string name="status_measured_cps_fmt">%1$.1f taps/s</string>
+    <string name="status_config_legal">Configuration valid</string>
+    <string name="status_config_illegal_fmt">Configuration invalid: %1$s</string>
+    <string name="status_unclean_shutdown_title">Previous run stopped unexpectedly</string>
+    <string name="status_unclean_shutdown_body_fmt">The app closed during an active run (%1$s). Contacts were released on teardown.</string>
+    <string name="status_unclean_shutdown_unknown">unsaved profile</string>
+    <string name="status_no_backend">No active backend available</string>
+    <string name="status_emergency_stopped_fmt">Emergency stop complete (%1$s)</string>
+
+    <string name="label_unknown">Unknown</string>
+    <string name="label_none">None</string>
+    <string name="label_enabled">Enabled</string>
+    <string name="label_disabled">Disabled</string>
+    <string name="label_available">Available</string>
+    <string name="label_unavailable">Unavailable</string>
+    <string name="label_granted">Granted</string>
+    <string name="label_missing">Missing</string>
+    <string name="label_degraded_fmt">Degraded (%1$s)</string>
+    <string name="label_loading">Loading…</string>
+
+    <!-- ConfigFields & McError -->
+    <string name="field_screen_width">Screen width</string>
+    <string name="field_screen_height">Screen height</string>
+    <string name="field_coord_x">X coordinate</string>
+    <string name="field_coord_y">Y coordinate</string>
+    <string name="field_region">Region</string>
+    <string name="field_path">Path</string>
+    <string name="field_radius">Humanizer radius</string>
+    <string name="field_deviation">Interval deviation</string>
+    <string name="field_duration">Duration</string>
+    <string name="field_macro">Macro</string>
+    <string name="field_profile">Profile</string>
+    <string name="field_target">Target</string>
+    <string name="field_capabilities">Capabilities</string>
+
+    <string name="err_allocation_failed">Memory allocation failed before operation could complete.</string>
+    <string name="err_config_out_of_bounds_fmt">%1$s value (%2$d) exceeds allowed limit (%3$d).</string>
+    <string name="err_config_empty_points_fmt">At least %1$d target point(s) required (currently %2$d).</string>
+    <string name="err_config_too_many_points_fmt">Too many target points (%2$d); maximum allowed is %1$d.</string>
+    <string name="err_config_period_too_small_fmt">Interval (%2$d ns) is below the minimum (%1$d ns).</string>
+    <string name="err_config_mode_mismatch_fmt">Configuration parameters do not match mode %1$s.</string>
+    <string name="err_store_io_fmt">Storage I/O error on %1$s during %2$s.</string>
+    <string name="err_store_no_space_fmt">Not enough storage space to write %1$s.</string>
+    <string name="err_store_serialize_fmt">Could not serialize data for %1$s.</string>
+    <string name="err_store_bad_magic_fmt">Unrecognized file header in %1$s.</string>
+    <string name="err_store_truncated_fmt">File %1$s is truncated or incomplete.</string>
+    <string name="err_store_future_version_fmt">File %1$s uses unsupported future format version %2$d.</string>
+    <string name="err_store_oversize_fmt">File %1$s (%2$d bytes) exceeds maximum allowed size.</string>
+    <string name="err_store_bad_json_fmt">Malformed data in %1$s near byte offset %2$d.</string>
+    <string name="err_store_duplicate_key_fmt">Duplicate key detected in %1$s near byte offset %2$d.</string>
+    <string name="err_store_uncertain_durability_fmt">Data saved to %1$s, but durability sync (%2$s) failed.</string>
+    <string name="err_backend_unavailable_fmt">Backend %1$s is unavailable: %2$s</string>
+    <string name="err_backend_probe_failed_fmt">Calibration probe failed on %1$s: %2$s</string>
+    <string name="err_backend_rejected_fmt">Backend %1$s rejected dispatch: %2$s</string>
+    <string name="err_backend_overrun_fmt">Batch exceeded backend %1$s capacity (%2$d contacts).</string>
+    <string name="err_backend_not_running_fmt">Backend %1$s is not currently in a running state.</string>
+    <string name="err_backend_release_failed_fmt">Failed to release contacts on %1$s (open IDs: %2$s). Retry emergency stop.</string>
+    <string name="err_backend_helper_dead_fmt">Privileged helper exited unexpectedly (code: %1$s).</string>
+    <string name="err_backend_helper_protocol_fmt">Helper rejected malformed protocol frame (code %1$d).</string>
+    <string name="err_backend_lost_mid_run_fmt">Backend %1$s became unavailable mid-run; contacts released.</string>
+    <string name="err_perm_denied_fmt">Permission denied: %1$s</string>
+    <string name="err_perm_revoked_fmt">Permission revoked: %1$s</string>
+    <string name="err_perm_overlay_missing">Overlay permission (Display over other apps) is required.</string>
+    <string name="err_perm_service_disabled">Accessibility service is disabled. Enable Klicker in Accessibility settings.</string>
+    <string name="err_record_aborted">Macro recording was aborted.</string>
+    <string name="err_record_empty">No contacts were captured during recording.</string>
+    <string name="err_record_limit_reached_fmt">Capture limit (%1$d events) reached; partial recording kept.</string>
+    <string name="err_record_screen_changed_fmt">Screen size changed (%1$dx%2$d to %3$dx%4$d) and placed a contact out of bounds.</string>
+    <string name="err_resilience_unclean_fmt">Previous run (%1$s) ended without a clean stop.</string>
+    <string name="err_resilience_boot_failed_fmt">Boot readiness step failed during %1$s.</string>
+    <string name="err_resilience_capability_lost_fmt">Required capability lost: %1$s</string>
+
+    <!-- Harness Screen -->
+    <string name="harness_title">Live Harness</string>
+    <string name="harness_subtitle">Observe real injected contacts, measured rate, and active backend status.</string>
+    <string name="harness_contacts_received_fmt">Contacts received: %1$d</string>
+    <string name="harness_measured_rate_fmt">Observed rate: %1$.1f taps/s</string>
+    <string name="harness_tap_surface_label">Target Tap Surface</string>
+    <string name="harness_tap_surface_hint">Tap here directly or run FreeRun to measure real contact receipt.</string>
+    <string name="harness_reset_counter">Reset Counter</string>
+    <string name="harness_quick_test_freerun">Quick Test FreeRun</string>
+    <string name="harness_accessibility_prompt">Enable the Klicker accessibility service to dispatch gestures.</string>
+
+    <!-- Onboarding Screen -->
+    <string name="onboarding_title">Welcome to Klicker</string>
+    <string name="onboarding_subtitle">Set up permissions and place your first target point in a few taps.</string>
+    <string name="onboarding_disclosure_title">Accessibility Privacy Summary</string>
+    <string name="onboarding_disclosure_reads">Reads: foreground app package name only when Profile auto-arming is enabled.</string>
+    <string name="onboarding_disclosure_never_reads">Never reads: screen text, passwords, form fields, or window contents.</string>
+    <string name="onboarding_step_a11y_title">1. Enable Accessibility Service</string>
+    <string name="onboarding_step_a11y_desc">Allows Klicker to dispatch touch gestures on your behalf.</string>
+    <string name="onboarding_step_overlay_title">2. Allow Floating Overlay</string>
+    <string name="onboarding_step_overlay_desc">Keeps Start, Stop, and Emergency Stop visible above any app.</string>
+    <string name="onboarding_step_point_title">3. Place Target Point</string>
+    <string name="onboarding_step_point_desc">Tap anywhere on the pad below to choose your first click coordinate.</string>
+    <string name="onboarding_tap_to_place_hint">Tap inside this box to set the target point</string>
+    <string name="onboarding_point_set_fmt">Target set at (%1$d, %2$d)</string>
+    <string name="onboarding_finish_and_start">Finish &amp; Start FreeRun</string>
+    <string name="onboarding_skip_to_app">Skip to Harness</string>
+    <string name="onboarding_completed_badge">Setup complete</string>
+
+    <!-- Modes & Presets -->
+    <string name="modes_title">Click Modes</string>
+    <string name="modes_presets_title">Quick Presets</string>
+    <string name="preset_reading_scroller">Reading Auto-Scroller</string>
+    <string name="preset_reading_scroller_desc">Gentle sliding sweep every few seconds for hands-free reading.</string>
+    <string name="preset_hold_to_charge">Hold-to-Charge</string>
+    <string name="preset_hold_to_charge_desc">Continuous LongClick contact held until you press Stop.</string>
+    <string name="preset_multi_zone_sweep">Multi-Zone Sweep</string>
+    <string name="preset_multi_zone_sweep_desc">Multipoint schedule rotating across independent tap zones.</string>
+    <string name="preset_burst_tapper">Burst Tapper</string>
+    <string name="preset_burst_tapper_desc">Rapid FreeRun cadence bounded by the active backend ceiling.</string>
+
+    <string name="mode_name_freerun">FreeRun</string>
+    <string name="mode_name_multipoint">Multipoint</string>
+    <string name="mode_name_synchronous">Synchronous</string>
+    <string name="mode_name_longclick">LongClick</string>
+    <string name="mode_name_replay">Replay</string>
+    <string name="mode_name_slidingclick">SlidingClick</string>
+    <string name="mode_name_perimeterclick">PerimeterClick</string>
+    <string name="mode_name_regionclick">RegionClick</string>
+
+    <string name="mode_desc_freerun">Repeated taps at one point on a steady interval.</string>
+    <string name="mode_desc_multipoint">Multiple points, each with its own interval and phase offset.</string>
+    <string name="mode_desc_synchronous">Multiple points sharing one schedule and dispatched together.</string>
+    <string name="mode_desc_longclick">One contact held continuously across gesture boundaries until stopped.</string>
+    <string name="mode_desc_replay">Plays back a captured Macro timing sequence.</string>
+    <string name="mode_desc_slidingclick">One held contact traversing an ordered multi-point Path.</string>
+    <string name="mode_desc_perimeterclick">Taps stepping sequentially along the outline of a Region.</string>
+    <string name="mode_desc_regionclick">Taps distributed uniformly inside a selected Region.</string>
+
+    <string name="mode_pick_points_btn">Pick Points</string>
+    <string name="mode_pick_region_btn">Pick Region</string>
+    <string name="mode_pick_path_btn">Pick Path</string>
+    <string name="mode_points_count_fmt">%1$d point(s) configured</string>
+    <string name="mode_region_summary_fmt">Region: (%1$d, %2$d) to (%3$d, %4$d)</string>
+    <string name="mode_region_unset">No region selected yet</string>
+    <string name="mode_path_summary_fmt">Path with %1$d waypoints</string>
+    <string name="mode_path_unset">No path selected yet</string>
+    <string name="mode_select_macro_label">Select Macro</string>
+    <string name="mode_no_macros_available">No saved macros yet. Record one in Recorder.</string>
+    <string name="mode_macro_selected_fmt">Macro: %1$s (%2$d steps)</string>
+    <string name="mode_macro_rescale_warning_fmt">Captured on %1$dx%2$d, current screen is %3$dx%4$d (scale %5$.2fx, %6$.2fy).</string>
+    <string name="mode_macro_same_screen">Macro matches current screen dimensions (1.00x).</string>
+    <string name="mode_period_ms_label">Interval (ms)</string>
+    <string name="mode_contact_duration_ms_label">Contact duration (ms)</string>
+    <string name="mode_perimeter_step_px_label">Perimeter step (px)</string>
+    <string name="mode_point_schedule_fmt">Point %1$d · period %2$d ms · phase %3$d ms</string>
+    <string name="mode_save_as_profile">Save as Profile</string>
+    <string name="mode_preview_overlay_toggle">Dry-Run Screen Preview</string>
+    <string name="mode_backend_comparison_fmt">Active %1$s vs floor %2$s</string>
+
+    <!-- PointPicker -->
+    <string name="point_picker_title">Pick Target Points</string>
+    <string name="point_picker_instructions">Tap the canvas to add points. Reorder or delete points below.</string>
+    <string name="point_picker_count_fmt">%1$d / %2$d points</string>
+    <string name="point_picker_exceeds_limit_fmt">Point count (%1$d) exceeds active backend limit (%2$d).</string>
+    <string name="point_picker_clear_all">Clear All</string>
+    <string name="point_picker_done">Done</string>
+    <string name="point_picker_empty">No points placed yet. Tap the canvas above.</string>
+    <string name="point_picker_item_fmt">Point %1$d: (%2$d, %3$d)</string>
+
+    <!-- RegionPicker -->
+    <string name="region_picker_title">Pick Target Region</string>
+    <string name="region_picker_instructions">Drag diagonally across the canvas to define the target rectangle.</string>
+    <string name="region_picker_dimensions_fmt">(%1$d, %2$d) to (%3$d, %4$d) · %5$dx%6$d px</string>
+    <string name="region_picker_degenerate_error">Region must have non-zero width and height.</string>
+    <string name="region_picker_done">Done</string>
+    <string name="region_picker_clear">Clear</string>
+
+    <!-- PathPicker -->
+    <string name="path_picker_title">Pick Slide Path</string>
+    <string name="path_picker_instructions">Tap or drag waypoints in order to trace the SlidingClick path.</string>
+    <string name="path_picker_count_fmt">%1$d / %2$d waypoints</string>
+    <string name="path_picker_too_short_error">Path requires at least 2 waypoints.</string>
+    <string name="path_picker_limit_reached_fmt">Maximum of %1$d waypoints reached.</string>
+    <string name="path_picker_done">Done</string>
+    <string name="path_picker_clear">Clear</string>
+
+    <!-- Humanizer -->
+    <string name="humanizer_title">Humanizer</string>
+    <string name="humanizer_enabled_label">Enable Humanizer</string>
+    <string name="humanizer_radius_fmt">Position radius: %1$d px</string>
+    <string name="humanizer_deviation_fmt">Interval deviation: %1$d percent</string>
+    <string name="humanizer_distribution_label">Distribution shape</string>
+    <string name="humanizer_dist_uniform">Uniform</string>
+    <string name="humanizer_dist_triangular">Triangular</string>
+    <string name="humanizer_preview_label">Sample Scatter Preview</string>
+    <string name="humanizer_honest_notice_title">What Humanizer Does</string>
+    <string name="humanizer_honest_notice_body">Humanizer adds bounded jitter to contact coordinates and timing intervals around your target. Klicker remains observable to Android and target apps via standard accessibility and input signals.</string>
+    <string name="humanizer_disabled_repro_note">When disabled, a fixed seed and config produce a bit-identical Plan.</string>
+    <string name="humanizer_granularity_note_fmt">Active backend position granularity: %1$.1f px</string>
+
+    <!-- Backends -->
+    <string name="backends_title">Input Backends</string>
+    <string name="backends_preference_label">Backend Selection Policy</string>
+    <string name="backend_pref_auto">Auto (Fastest Available)</string>
+    <string name="backend_pref_a11y">Pin Accessibility</string>
+    <string name="backend_pref_shizuku">Pin Shizuku</string>
+    <string name="backend_pref_root">Pin Root</string>
+    <string name="backend_name_a11y">Accessibility</string>
+    <string name="backend_name_shizuku">Shizuku</string>
+    <string name="backend_name_root">Root</string>
+    <string name="backend_max_contacts_fmt">Max concurrent contacts: %1$d</string>
+    <string name="backend_max_duration_fmt">Max gesture duration: %1$d ms</string>
+    <string name="backend_min_duration_fmt">Min contact duration: %1$d ms</string>
+    <string name="backend_granularity_fmt">Position granularity: %1$.1f px</string>
+    <string name="backend_shizuku_request_perm">Request Shizuku Permission</string>
+    <string name="backend_shizuku_absent_note">Shizuku is not installed or its binder service is not running.</string>
+    <string name="backend_shizuku_unauth_note">Shizuku is running, but permission for Klicker has not been granted yet.</string>
+    <string name="backend_root_optional_note">Root is completely optional and never prompted automatically. Accessibility works on every stock device.</string>
+    <string name="backend_pinned_degraded_fmt">Pinned %1$s is unavailable; temporarily running via %2$s.</string>
+
+    <!-- Profiles -->
+    <string name="profiles_title">Profiles</string>
+    <string name="profiles_save_current_title">Save Active Configuration</string>
+    <string name="profiles_name_hint">Profile name</string>
+    <string name="profiles_target_package_label">Target App Package (Optional)</string>
+    <string name="profiles_target_none">Any app (no target filter)</string>
+    <string name="profiles_pick_app">Pick Installed App</string>
+    <string name="profiles_manual_package_hint">com.example.app</string>
+    <string name="profiles_app_picker_title">Choose Target App</string>
+    <string name="profiles_app_picker_empty">No launcher apps returned by system query.</string>
+    <string name="profiles_empty">No saved profiles yet.</string>
+    <string name="profiles_arm_btn">Arm</string>
+    <string name="profiles_load_btn">Load</string>
+    <string name="profiles_duplicate_btn">Duplicate</string>
+    <string name="profiles_export_bundle">Export Bundle</string>
+    <string name="profiles_import_bundle">Import Bundle</string>
+    <string name="profiles_bundle_exported_fmt">Exported %1$d profile(s) and %2$d macro(s).</string>
+    <string name="profiles_bundle_imported_fmt">Imported %1$d profile(s) and %2$d macro(s).</string>
+    <string name="profiles_safety_summary_title">Profile Safety Summary</string>
+    <string name="profiles_safety_bounds_fmt">Bounds: %1$s</string>
+    <string name="profiles_safety_headroom_fmt">Points %1$d / %2$d backend max contacts</string>
+    <string name="profiles_safety_humanizer_fmt">Humanizer %1$s · radius %2$d px · ±%3$d percent</string>
+    <string name="profiles_validation_illegal_fmt">Cannot run on current backend: %1$s</string>
+    <string name="profiles_activation_note">Opening a bound target app arms its Profile automatically, but never starts tapping until you press Start.</string>
+
+    <!-- Recorder -->
+    <string name="recorder_title">Macro Recorder</string>
+    <string name="recorder_limitation_passthrough">On Android 14+, pass-through capture records your taps while the app underneath responds normally.</string>
+    <string name="recorder_limitation_consuming">On Android 10–13, the capture layer consumes touches so the app underneath will not react during recording.</string>
+    <string name="recorder_macro_name_hint">Macro name</string>
+    <string name="recorder_start_capture">Start Capture</string>
+    <string name="recorder_stop_capture">Stop Capture</string>
+    <string name="recorder_discard_capture">Discard Capture</string>
+    <string name="recorder_save_macro">Save Macro</string>
+    <string name="recorder_state_idle">Recorder ready</string>
+    <string name="recorder_state_recording_fmt">Recording in progress (%1$d steps)…</string>
+    <string name="recorder_state_captured_fmt">Unsaved capture (%1$s): %2$d steps ready to save</string>
+    <string name="recorder_saved_macros_title">Saved Macros</string>
+    <string name="recorder_macros_empty">No saved macros yet.</string>
+    <string name="recorder_macro_meta_fmt">%1$d steps · %2$dx%3$d px</string>
+    <string name="recorder_replay_macro_btn">Load in Replay</string>
+
+    <!-- Cosmetics -->
+    <string name="cosmetics_title">Cosmetics</string>
+    <string name="cosmetics_visual_only_notice">Cosmetics change only overlay appearance, colors, and iconography. Every functional mode, speed, and profile is free in all builds.</string>
+    <string name="cosmetics_cat_skins">Overlay Skins</string>
+    <string name="cosmetics_cat_palettes">Accent Palettes</string>
+    <string name="cosmetics_cat_icons">Icon Sets</string>
+    <string name="cosmetics_cat_hud">HUD Styles</string>
+    <string name="cosmetics_unlocked">Unlocked</string>
+    <string name="cosmetics_selected">Selected</string>
+    <string name="cosmetics_unlock_free">Unlock (Free)</string>
+    <string name="cosmetics_select_btn">Select</string>
+    <string name="cosmetics_item_label_fmt">%1$s · %2$s</string>
+    <string name="cosmetics_palette_item_fmt">Palette #%1$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_locale_title">Language</string>
+    <string name="settings_locale_system">Follow System</string>
+    <string name="settings_locale_en">English</string>
+    <string name="settings_locale_pt_br">Portuguese (Brazil)</string>
+    <string name="settings_locale_es">Spanish</string>
+    <string name="settings_overlay_title">Floating Overlay</string>
+    <string name="settings_overlay_show">Show Overlay</string>
+    <string name="settings_overlay_hide">Hide Overlay</string>
+    <string name="settings_overlay_reset_position">Reset Overlay Position</string>
+    <string name="settings_overlay_pos_fmt">Saved position: (%1$d, %2$d)</string>
+    <string name="settings_boot_title">Boot Readiness</string>
+    <string name="settings_boot_restore_overlay">Restore overlay after reboot</string>
+    <string name="settings_boot_rearm_profile">Re-arm last bound profile after reboot</string>
+    <string name="settings_boot_never_autostart_note">Safety guarantee: Klicker only restores readiness at boot and never starts dispatching taps automatically.</string>
+    <string name="settings_cues_title">Feedback Cues</string>
+    <string name="settings_cue_visual_pulse">Visual pulse on contact dispatch</string>
+    <string name="settings_cue_haptic">Subtle haptic pulse on contact dispatch</string>
+    <string name="settings_cues_rate_note">Cues pause automatically at high tap rates to keep steady-state dispatch allocation-free.</string>
+    <string name="settings_humanizer_defaults_summary_fmt">Defaults: %1$s · radius %2$d px · ±%3$d percent</string>
+
+    <!-- Diagnostics -->
+    <string name="diagnostics_title">Diagnostics</string>
+    <string name="diagnostics_export_btn">Export Diagnostics</string>
+    <string name="diagnostics_exported_msg">Diagnostics log exported.</string>
+    <string name="diagnostics_filter_label">Filter events</string>
+    <string name="diagnostics_filter_all">All</string>
+    <string name="diagnostics_filter_errors">Errors</string>
+    <string name="diagnostics_filter_lifecycle">Lifecycle</string>
+    <string name="diagnostics_filter_permissions">Permissions</string>
+    <string name="diagnostics_empty">No diagnostic events recorded yet.</string>
+    <string name="diagnostics_redaction_note">Bounded 200-event ring. Package names and tap coordinates are redacted at write time.</string>
+    <string name="diagnostics_unclean_banner_title">Unclean Shutdown Detected</string>
+    <string name="diagnostics_unclean_banner_body_fmt">Last active profile: %1$s. All contacts were released on teardown.</string>
+
+    <!-- Resilience -->
+    <string name="resilience_title">Resilience &amp; Capabilities</string>
+    <string name="resilience_capabilities_title">Live Capabilities</string>
+    <string name="resilience_cap_accessibility">Accessibility Service</string>
+    <string name="resilience_cap_overlay">Floating Overlay Permission</string>
+    <string name="resilience_cap_notifications">Notifications Permission</string>
+    <string name="resilience_cap_battery">Battery Exemption</string>
+    <string name="resilience_cap_backend_a11y">Accessibility Backend</string>
+    <string name="resilience_cap_backend_shizuku">Shizuku Backend</string>
+    <string name="resilience_cap_backend_root">Root Backend</string>
+    <string name="resilience_battery_title">Battery Optimization</string>
+    <string name="resilience_battery_exempt_on">Unrestricted (Battery optimization exempted)</string>
+    <string name="resilience_battery_exempt_off">Optimized (Doze may pause background service)</string>
+    <string name="resilience_battery_open_settings">Open Battery Optimization Settings</string>
+    <string name="resilience_battery_no_settings_handler">No system battery optimization settings screen available on this ROM.</string>
+    <string name="resilience_battery_honest_disclaimer">Battery exemption reduces Android Doze interruptions, though manufacturer process managers may still stop the accessibility service.</string>
+    <string name="resilience_oem_title_fmt">Device Guidance (%1$s)</string>
+    <string name="resilience_oem_xiaomi">MIUI / HyperOS: enable Autostart for Klicker, set Battery Saver to No restrictions, and lock the app in Recents.</string>
+    <string name="resilience_oem_samsung">One UI: add Klicker to Never sleeping apps under Device care &gt; Battery &gt; Background usage limits.</string>
+    <string name="resilience_oem_oneplus_oppo">ColorOS / OxygenOS: allow Auto-launch and Disable background freeze in App battery management.</string>
+    <string name="resilience_oem_huawei_honor">EMUI / MagicOS: switch App launch from Automatic to Manage manually and keep all three toggles enabled.</string>
+    <string name="resilience_oem_vivo">FuntouchOS / OriginOS: allow High background power consumption and Autostart in iManager.</string>
+    <string name="resilience_oem_generic">Check your device battery settings to exempt Klicker from background restrictions and keep the accessibility service active.</string>
+    <string name="resilience_notif_degraded_note">Notifications are denied: the notification Stop shortcut is disabled, while the floating overlay Stop control remains active.</string>
+    <string name="resilience_boot_status_fmt">Boot flags — Restore overlay: %1$s · Re-arm profile: %2$s</string>
+
+    <!-- Wave 1B / Wave 2: Drawer & Top Bar -->
+    <string name="cd_open_drawer">Open navigation drawer</string>
+    <string name="cd_cycle_theme">Cycle theme mode</string>
+    <string name="drawer_section_workspace">Workspace</string>
+    <string name="drawer_section_tools">Tools &amp; System</string>
+    <string name="drawer_theme_label">Theme</string>
+
+    <!-- Wave 1B / Wave 2: Theme Modes -->
+    <string name="settings_theme_title">Appearance &amp; Theme</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="theme_mode_dim">Dim</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_system_desc">Follow Android system appearance</string>
+    <string name="theme_mode_dark_desc">Obsidian high-contrast dark chassis</string>
+    <string name="theme_mode_dim_desc">Graphite softened dark chassis</string>
+    <string name="theme_mode_light_desc">Alabaster daylight chassis</string>
+
+    <!-- Wave 1B: Mapped McError Reason Codes -->
+    <string name="err_reason_no_backend">Enable Accessibility, Shizuku, or Root in Backends</string>
+    <string name="err_reason_service_disabled">Accessibility service is disabled</string>
+    <string name="err_reason_not_armed">Controller must be armed before starting</string>
+    <string name="err_reason_illegal_state_idle">Controller is idle and not ready to run</string>
+    <string name="err_reason_invalid_config">Active configuration is invalid</string>
+    <string name="err_reason_permission_revoked">Required permission was revoked</string>
+    <string name="err_reason_dispatch_failed">Gesture dispatch failed</string>
+    <string name="err_reason_not_granted">Permission has not been granted</string>
+    <string name="err_reason_helper_unavailable">Privileged helper service is unavailable</string>
+    <string name="err_reason_cancelled">Operation was cancelled</string>
+    <string name="err_reason_timeout">Operation timed out</string>
+    <string name="err_reason_unknown">Unknown error</string>
+
+    <!-- Wave 2: Backend Boundary State Badges -->
+    <string name="backend_state_selected">Selected</string>
+    <string name="backend_state_available">Available</string>
+    <string name="backend_state_degraded">Degraded</string>
+    <string name="backend_state_unauthorized">Unauthorized</string>
+    <string name="backend_state_failed">Failed</string>
+    <string name="backend_state_unavailable">Unavailable</string>
+    <string name="backend_probing">Probing…</string>
+
+    <!-- Wave 2: 22 Localized Cosmetic Display Names -->
+    <string name="cosmetic_skin_pill">Pill</string>
+    <string name="cosmetic_skin_compact_orb">Compact Orb</string>
+    <string name="cosmetic_skin_docked_bar">Docked Bar</string>
+    <string name="cosmetic_skin_minimal_ring">Minimal Ring</string>
+    <string name="cosmetic_skin_tactical_crosshair">Tactical Crosshair</string>
+    <string name="cosmetic_skin_corner_tab">Corner Tab</string>
+
+    <string name="cosmetic_palette_cobalt">Cobalt</string>
+    <string name="cosmetic_palette_emerald">Emerald</string>
+    <string name="cosmetic_palette_amber">Amber</string>
+    <string name="cosmetic_palette_crimson">Crimson Rose</string>
+    <string name="cosmetic_palette_violet">Violet</string>
+    <string name="cosmetic_palette_cyan">Cyan</string>
+    <string name="cosmetic_palette_forge_industrial">Forge Industrial</string>
+    <string name="cosmetic_palette_phosphor_scope">Phosphor Scope</string>
+
+    <string name="cosmetic_icons_geometric">Geometric</string>
+    <string name="cosmetic_icons_tactile">Tactile</string>
+    <string name="cosmetic_icons_high_contrast">High Contrast</string>
+    <string name="cosmetic_icons_accessibility_large">Accessibility Large</string>
+
+    <string name="cosmetic_hud_flat">Flat</string>
+    <string name="cosmetic_hud_outlined">Outlined</string>
+    <string name="cosmetic_hud_elevated">Elevated</string>
+    <string name="cosmetic_hud_compact">Compact HUD</string>
+
+    <!-- Wave 2: Mode Config, Confirmations, Undo, Overlay, Diagnostics, Harness -->
+    <string name="mode_phase_ms_label">Phase offset (ms)</string>
+
+    <string name="confirm_delete_profile_title">Delete profile?</string>
+    <string name="confirm_delete_profile_body">This profile will be removed from saved profiles. You can undo right after deleting.</string>
+    <string name="confirm_delete_macro_title">Delete macro?</string>
+    <string name="confirm_delete_macro_body">This macro will be removed from saved macros. You can undo right after deleting.</string>
+    <string name="confirm_import_bundle_title">Import bundle?</string>
+    <string name="confirm_import_bundle_body">Importing will merge profiles and macros from the bundle into your library.</string>
+    <string name="confirm_reset_overlay_title">Reset overlay position?</string>
+    <string name="confirm_reset_overlay_body">The floating overlay will return to its default screen coordinates.</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_undo">Undo</string>
+    <string name="snackbar_profile_deleted">Profile deleted</string>
+    <string name="snackbar_macro_deleted">Macro deleted</string>
+
+    <string name="overlay_collapse">Collapse overlay</string>
+    <string name="overlay_expand">Expand overlay</string>
+    <string name="overlay_idle_label">Ready</string>
+
+    <string name="diag_level_info">Info</string>
+    <string name="diag_level_warn">Warn</string>
+    <string name="diag_level_error">Error</string>
+
+    <string name="harness_metric_contacts">Contacts</string>
+    <string name="harness_metric_rate">Rate</string>
+    <string name="harness_metric_backend">Backend</string>
+    <string name="harness_reticle_label">Target reticle</string>
+
+    <!-- UX Overhaul: Active Session Banner -->
+    <string name="action_launch_controller">Launch Controller</string>
+    <string name="action_close_controller">Close Controller</string>
+    <string name="status_ready_pill">Ready</string>
+
+    <!-- UX Overhaul: Hero Home Launchpad -->
+    <string name="launchpad_title">Launchpad</string>
+    <string name="launchpad_mode_single_title">Single Point</string>
+    <string name="launchpad_mode_single_desc">One tap target on a steady interval</string>
+    <string name="launchpad_mode_multi_title">Multi Point</string>
+    <string name="launchpad_mode_multi_desc">Chain numbered targets in sequence</string>
+    <string name="launchpad_mode_swipe_title">Swipe Path</string>
+    <string name="launchpad_mode_swipe_desc">Drag along an ordered waypoint path</string>
+    <string name="launchpad_mode_hold_title">Long Press</string>
+    <string name="launchpad_mode_hold_desc">Hold one contact until stopped</string>
+    <string name="launchpad_advanced_modes_link">All 8 modes &amp; presets</string>
+    <string name="launchpad_quick_interval_label">Quick interval</string>
+    <string name="launchpad_cta_launch">Launch Floating Controller</string>
+    <string name="launchpad_cta_close">Close Floating Controller</string>
+    <string name="launchpad_shortcut_profiles">Profiles</string>
+    <string name="launchpad_shortcut_recorder">Recorder</string>
+    <string name="launchpad_shortcut_themes">Themes</string>
+    <string name="launchpad_cps_bench_title">Live CPS Test Bench</string>
+    <string name="launchpad_cps_bench_subtitle">Measure real injected taps and latency</string>
+    <string name="launchpad_ready_missing_title">Permissions needed before launch</string>
+    <string name="launchpad_ready_enable_a11y">Enable Accessibility</string>
+    <string name="launchpad_ready_enable_overlay">Allow Overlay</string>
+
+    <!-- UX Overhaul: Guided 3-Step Wizard -->
+    <string name="wizard_step_1_label">Accessibility</string>
+    <string name="wizard_step_2_label">Overlay</string>
+    <string name="wizard_step_3_label">First Target</string>
+    <string name="wizard_demo_hint">Tap the preview pad to place your first target</string>
+    <string name="wizard_step_1_title">Turn on Accessibility</string>
+    <string name="wizard_step_1_body">Required so Klicker can dispatch touch gestures on your command.</string>
+    <string name="wizard_step_1_cta">Open Accessibility Settings</string>
+    <string name="wizard_step_2_title">Allow Floating Controller</string>
+    <string name="wizard_step_2_body">Lets Klicker show target markers and Start/Stop controls over any app.</string>
+    <string name="wizard_step_2_cta">Grant Overlay Permission</string>
+    <string name="wizard_step_3_title">Place Your First Target</string>
+    <string name="wizard_step_3_body">Tap anywhere on the target pad below, then launch.</string>
+
+    <!-- UX Overhaul: 52dp Overlay Rail & TargetQuickPopover -->
+    <string name="overlay_add_target">Add target</string>
+    <string name="overlay_remove_target">Remove target</string>
+    <string name="overlay_toggle_targets">Show or hide targets</string>
+    <string name="overlay_quick_config">Quick settings</string>
+    <string name="overlay_close">Close overlay</string>
+    <string name="overlay_drag_collapse">Drag handle or tap to collapse</string>
+    <string name="target_popover_edit_title_fmt">Edit Target #%1$d</string>
+    <string name="target_popover_global_title">Quick Timing</string>
+    <string name="target_popover_interval_label">Interval</string>
+    <string name="target_popover_duration_label">Hold duration</string>
+    <string name="target_popover_fast_interval_note">Very short intervals may be capped by the active backend. Press Power or Volume anytime to emergency-stop.</string>
+    <string name="target_popover_safe_floor_note">Safe floor active: minimum 1 ms (with automatic 1 ms lift gap between taps to prevent Android crashes). Tap Stop, Volume, or Power anytime.</string>
+    <string name="target_popover_remove">Remove</string>
+    <string name="target_popover_done">Done</string>
+    <string name="unit_ms">msec</string>
+    <string name="unit_sec">sec</string>
+
+    <!-- UX Overhaul: Profiles -->
+    <string name="profiles_load_and_launch">Load &amp; Launch</string>
+
+    <!-- Hardware safety stop reasons -->
+    <string name="err_reason_screen_off">Screen turned off</string>
+    <string name="err_reason_volume_key">Volume button pressed</string>
+
+    <!-- Overlay Save / Close -->
+    <string name="overlay_save_close">Save or close</string>
+    <string name="overlay_save_profile">Save profile</string>
+    <string name="overlay_profile_saved">Profile saved</string>
+    <string name="overlay_save_popover_title">Floating controller</string>
+    <string name="overlay_save_popover_name_hint">Profile name</string>
+
+    <!-- Steps Mode & Looping -->
+    <string name="mode_steps_name">Steps</string>
+    <string name="mode_steps_desc">Click a sequence of targets step by step with custom waits and optional smart UI box tracking.</string>
+    <string name="steps_smart_mode_label">Smart UI targeting</string>
+    <string name="steps_smart_mode_desc">Tracks the original UI box by structure even if it moves (never reads text or passwords). Turn off for manual coordinates.</string>
+    <string name="steps_add_step">Add step</string>
+    <string name="steps_step_title_fmt">Step %1$d</string>
+    <string name="steps_wait_before_ms_label">Wait before click (ms)</string>
+    <string name="steps_smart_locked_badge">UI Box locked</string>
+    <string name="steps_manual_badge">Manual point</string>
+    <string name="steps_empty_hint">Add at least one step to configure your sequence.</string>
+    <string name="loop_section_title">Looping</string>
+    <string name="loop_forever_label">Loop continuously</string>
+    <string name="loop_count_label">Repeat cycles</string>
+
+    <!-- Onboarding Restricted Settings & Privacy -->
+    <string name="onboarding_restricted_title">Switch grayed out on Android 13+?</string>
+    <string name="onboarding_restricted_body">Android blocks Accessibility for sideloaded apps until unlocked. Tap Open App Info → ⋮ (top right) → Allow restricted settings, then return here.</string>
+    <string name="onboarding_open_app_info">Open App Info</string>
+    <string name="onboarding_privacy_smart_note">Smart Steps optionally inspects UI element bounds and IDs only — never text, passwords, or keystrokes.</string>
+
+    <!-- About & Authors -->
+    <string name="nav_authors">About &amp; Authors</string>
+    <string name="authors_hero_title">Built against ad-slop and paywalls</string>
+    <string name="authors_hero_body">Every autoclicker mode, preset, backend, and theme in Klicker is free forever. No subscription traps, no paywalled speed limits, and no hidden telemetry.</string>
+    <string name="authors_creator_heading">Author</string>
+    <string name="authors_creator_name">Created by Protoncracker</string>
+    <string name="authors_creator_bio">Security researcher, open-source developer, and privacy tooling builder focused on fast, honest software that respects the user.</string>
+    <string name="authors_support_heading">Support the movement</string>
+    <string name="authors_support_body">Help keep utility apps clean, open-source, and free of ad-slop. Star the repo, share Klicker with friends, report bugs, or explore more projects.</string>
+    <string name="authors_btn_website">Visit protoncracker.com</string>
+    <string name="authors_btn_github">Open GitHub (@Protoncracker)</string>
+    <string name="authors_license_note">Open-source under GNU GPLv3 · Every feature free, no ads</string>
+    <string name="authors_eyebrow">Open-source movement</string>
+    <string name="authors_pledge_no_paywalls">Zero paywalls</string>
+    <string name="authors_pledge_no_adslop">Zero ad-slop</string>
+    <string name="authors_pledge_open_source">GPLv3 forever</string>
+    <string name="authors_monthly_label">Monthly backing</string>
+    <string name="authors_featured_badge">Top pick</string>
+    <string name="authors_sponsors_title">Sponsor on GitHub</string>
+    <string name="authors_sponsors_desc">Zero platform fees — goes straight to open-source tools</string>
+    <string name="authors_patreon_title">Back on Patreon</string>
+    <string name="authors_patreon_desc">Monthly membership supporting independent builds</string>
+    <string name="authors_onetime_label">One-time &amp; privacy tips</string>
+    <string name="authors_kofi_title">Tip on Ko-fi</string>
+    <string name="authors_bmc_title">Buy Me a Coffee</string>
+    <string name="authors_paypal_title">Send via PayPal</string>
+    <string name="authors_monero_title">Donate Monero</string>
+    <string name="authors_pix_title">Instant Pix (Brazil)</string>
+    <string name="authors_pix_copy_btn">Copy key</string>
+    <string name="authors_pix_copied">Copied</string>
+    <string name="authors_all_options_btn">View all donation options &amp; leaderboard</string>
+    <string name="authors_btn_discord">Join Discord</string>
+    <string name="authors_free_help_heading">Free ways to help</string>
+    <string name="authors_free_help_body">No money needed — sharing Klicker or starring the repo helps more people ditch ad-slop autoclickers.</string>
+    <string name="authors_share_btn">Share Klicker</string>
+    <string name="authors_star_btn">Star on GitHub</string>
+    <string name="authors_share_text">Check out Klicker — a fast, open-source Android autoclicker with zero paywalls or ad-slop: %1$s</string>
+    <string name="authors_version_fmt">v%1$s</string>
+
+    <!-- Configurable hardware panic-stop keys -->
+    <string name="settings_panic_keys_title">Panic Stop Keys</string>
+    <string name="settings_panic_keys_subtitle">Hardware triggers that immediately stop active clicking</string>
+    <string name="settings_panic_key_power">Power / Screen Off</string>
+    <string name="settings_panic_key_vol_up">Volume Up</string>
+    <string name="settings_panic_key_vol_down">Volume Down</string>
+    <string name="settings_panic_keys_min_one_note">At least one panic key must stay enabled.</string>
+</resources>
